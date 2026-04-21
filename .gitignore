@@ -1,0 +1,43 @@
+/.DS_Store
+
+# Игнорировать временные файлы IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Игнорировать бинарные файлы .NET (рекурсивно для всех подпапок)
+**/bin/
+**/obj/
+**/TestResults/
+
+# Игнорировать файлы окружения (кроме .env.example)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Игнорировать файлы сборки и логи
+*.log
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# Игнорировать системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+
+# Игнорировать выходные файлы Docker (кроме основного docker-compose.yml)
+docker-compose.override.yml
+
+# Игнорировать пользовательские настройки
+*.user
+*.userosscache
+*.sln.docstates
